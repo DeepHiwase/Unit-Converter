@@ -1,0 +1,14 @@
+{
+  "name": "unit-converter",
+  "version": "1.0.0",
+  "description": "A simple web app to convert between length, weight, and temperature units.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
