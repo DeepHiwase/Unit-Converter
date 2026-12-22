@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit Converter - Weight</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Unit Converter</h1>
+      <nav>
+        <a href="/">Length</a>
+        <a href="/weight.html" class="active">Weight</a>
+        <a href="/temperature.html">Temperature</a>
+      </nav>
+
+      <form id="converter-form" data-type="weight">
+        <p id="error-text" class="error"></p>
+        <label for="value">Enter the weight to convert</label>
+        <input id="value" type="number" step="any" required />
+
+        <label for="from">Unit to Convert from</label>
+        <select id="from">
+          <option value="milligram">Milligram</option>
+          <option value="gram">Gram</option>
+          <option value="kilogram" selected>Kilogram</option>
+          <option value="ounce">Ounce</option>
+          <option value="pound">Pound</option>
+        </select>
+
+        <label for="to">Unit to Convert to</label>
+        <select id="to">
+          <option value="milligram">Milligram</option>
+          <option value="gram" selected>Gram</option>
+          <option value="kilogram">Kilogram</option>
+          <option value="ounce">Ounce</option>
+          <option value="pound">Pound</option>
+        </select>
+
+        <button type="submit">Convert</button>
+      </form>
+
+      <section id="result-box" class="result-box">
+        <p class="result-label">Result of your calculation</p>
+        <p id="result-text" class="result-value"></p>
+        <button id="reset-btn" type="button">Reset</button>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
